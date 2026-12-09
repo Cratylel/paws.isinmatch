@@ -1,0 +1,7 @@
+{
+  "Name": "paws.isinmatch",
+  "Description": "Party list: friends who are in a match are shown green. Needs plugins/paws.isinmatch.dll.",
+  "Version": "1.0.0",
+  "RequiredOnClient": false,
+  "LoadPriority": 10
+}
